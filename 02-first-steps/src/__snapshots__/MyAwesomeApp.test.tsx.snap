@@ -1,0 +1,99 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > Should match snapshot 1`] = `
+<div>
+  <div
+    data-testid="div-app"
+  >
+    <h1
+      data-testid="first-name-title"
+    >
+       
+      Tania
+       
+    </h1>
+    <h3>
+       
+      Luna
+       
+    </h3>
+    <p>
+       
+      Halo
+      Hollow Knight
+      Hogwarts Legacy
+      pinballt
+       
+    </p>
+    <p>
+       
+      Halo, Hollow Knight, Hogwarts Legacy, pinballt
+       
+    </p>
+    <h1>
+       
+       
+    </h1>
+    <h1>
+       
+      No activo
+       
+    </h1>
+    <p
+      style="background-color: gray; color: white; inline-size: 400px;"
+    >
+       
+      {"zipCode":"12345","city":"Ciudad de México","country":"México"}
+       
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > Should match snapshot 2`] = `
+<div
+  data-testid="div-app"
+>
+  <h1
+    data-testid="first-name-title"
+  >
+     
+    Tania
+     
+  </h1>
+  <h3>
+     
+    Luna
+     
+  </h3>
+  <p>
+     
+    Halo
+    Hollow Knight
+    Hogwarts Legacy
+    pinballt
+     
+  </p>
+  <p>
+     
+    Halo, Hollow Knight, Hogwarts Legacy, pinballt
+     
+  </p>
+  <h1>
+     
+     
+  </h1>
+  <h1>
+     
+    No activo
+     
+  </h1>
+  <p
+    style="background-color: gray; color: white; inline-size: 400px;"
+  >
+     
+    {"zipCode":"12345","city":"Ciudad de México","country":"México"}
+     
+  </p>
+</div>
+`;
